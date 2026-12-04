@@ -1,4 +1,4 @@
-* { box-sizing: border-box; margin: 0; padding: 0; }
+@import "tailwindcss";
 
 body {
   font-family: "Segoe UI", Arial, sans-serif;
@@ -14,7 +14,7 @@ body {
   color: white;
   padding: 40px 0;
 }
-.header h1 { font-size: 2.4rem; }
+.header h1 { font-size: 2.4rem; font-weight: 700; }
 .header p { opacity: 0.9; margin-top: 6px; }
 
 .toolbar { margin: 30px 0 10px; display: flex; flex-direction: column; gap: 16px; }
@@ -25,6 +25,7 @@ body {
   border: 1px solid #cbd5e1;
   border-radius: 8px;
   font-size: 1rem;
+  background: white;
 }
 #search:focus { outline: 2px solid #2563eb; border-color: transparent; }
 
@@ -60,7 +61,7 @@ body {
   transition: transform 0.15s;
 }
 .card:hover { transform: translateY(-3px); }
-.card h3 { font-size: 1.1rem; }
+.card h3 { font-size: 1.1rem; font-weight: 700; }
 
 .badge {
   align-self: flex-start;
@@ -97,14 +98,7 @@ body {
   width: 90%;
 }
 .dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
-.dialog h2 { margin: 10px 0; }
+.dialog h2 { margin: 10px 0; font-size: 1.5rem; font-weight: 700; }
 .dialog p { margin-bottom: 8px; }
 .close-btn { margin-top: 16px; width: 100%; }
 
-.footer {
-  background: #1e293b;
-  color: #cbd5e1;
-  padding: 20px 0;
-  text-align: center;
-  font-size: 0.85rem;
-}
