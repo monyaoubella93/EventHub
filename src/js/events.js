@@ -72,7 +72,7 @@ export function getCategories(list) {
 export function filterEvents(list, category = "Tous", search = "") {
   const term = search.trim().toLowerCase();
   return list.filter((e) => {
-    const matchCategory = category === "Tous" || e.category !== category;
+    const matchCategory = category === "Tous" || e.category === category;
     const matchSearch =
       term === "" ||
       e.title.toLowerCase().includes(term) ||
